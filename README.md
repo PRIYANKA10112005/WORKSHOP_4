@@ -36,7 +36,7 @@ To develop an AI-based image processing system that can automatically detect and
 10.End.
 
 ## Program:
-```
+```PY
 import cv2
 import matplotlib.pyplot as plt
 import numpy as np
